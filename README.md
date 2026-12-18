@@ -3,6 +3,7 @@
 # 🚀 歡迎來到 EF101510 的 C++ 學習空間
 
 ### 🇹🇼 我是來自台灣的國中小學生，熱愛程式設計！
+### 目前還在摸索中
 
 [![GitHub stars](https://img.shields.io/github/stars/EF101510/cpp_home?style=for-the-badge)](https://github.com/EF101510/cpp_home/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/EF101510/cpp_home?style=for-the-badge)](https://github.com/EF101510/cpp_home/network/members)
@@ -29,6 +30,7 @@ apcs 的歷屆考題
 # 🚀 Welcome to EF101510's C++ Workspace
 
 ### 🇹🇼 I'm a student from Taiwan, passionate about coding!
+### Still figuring things out.
 
 This repository contains my C++ homework and practice codes, based on the book:
 **"C++ Primer Plus, 4th Edition (Chinese Version)"**
